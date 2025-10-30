@@ -1,0 +1,18 @@
+{
+  "name": "Room Revival",
+  "permissions": [],
+  "scopes": [
+    "product_list:write"
+  ],
+  "trusted_domains": [
+    "api.fal.ai",
+    "cdn.fal.ai",
+    "queue.fal.run",
+    "fal.media",
+    "v3b.fal.media",
+    "artisanborn.com"
+  ],
+  "privacy_policy_url": "https://example.com/privacy",
+  "terms_url": "https://example.com/terms",
+  "handle": "room-revival"
+}
