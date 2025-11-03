@@ -24,7 +24,7 @@ interface FalImageResult {
 /**
  * Generate a room redesign using fal.ai's GPT Image 1 Mini Edit model
  * @param roomImageUrl - URL or base64 data URL of the room photo
- * @param style - The style to apply (modern, traditional, colonial)
+ * @param style - The style to apply (modern, traditional, scandinavian)
  * @param products - Products to include in the design
  * @returns Generated image URL
  */

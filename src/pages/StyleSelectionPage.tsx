@@ -2,6 +2,9 @@ import { useLocation, useNavigate } from 'react-router';
 import { StyleCard } from '../components/StyleCard';
 import { styleMetadata } from '../data/products';
 import { StyleType } from '../types';
+import modernImage from '../assets/styles/modern.jpg';
+import traditionalImage from '../assets/styles/traditional.jpg';
+import scandinavianImage from '../assets/styles/scandinavian.jpg';
 
 interface LocationState {
   photoFile: File;
@@ -29,21 +32,24 @@ export function StyleSelectionPage() {
     });
   };
 
-  const styles: Array<{ id: StyleType; name: string; description: string }> = [
+  const styles: Array<{ id: StyleType; name: string; description: string; imageUrl: string }> = [
     {
       id: 'modern',
       name: styleMetadata.modern.name,
       description: styleMetadata.modern.description,
+      imageUrl: modernImage,
     },
     {
       id: 'traditional',
       name: styleMetadata.traditional.name,
       description: styleMetadata.traditional.description,
+      imageUrl: traditionalImage,
     },
     {
-      id: 'colonial',
-      name: styleMetadata.colonial.name,
-      description: styleMetadata.colonial.description,
+      id: 'scandinavian',
+      name: styleMetadata.scandinavian.name,
+      description: styleMetadata.scandinavian.description,
+      imageUrl: scandinavianImage,
     },
   ];
 
@@ -60,6 +66,7 @@ export function StyleSelectionPage() {
               id={style.id}
               name={style.name}
               description={style.description}
+              imageUrl={style.imageUrl}
               onSelect={handleStyleSelect}
             />
           ))}

@@ -41,30 +41,30 @@ export const productData: ProductData = {
       },
     ],
   },
-  colonial: {
+  scandinavian: {
     products: [
       {
-        name: "Colonial Candle Holder",
+        name: "Minimalist Candle Holder",
         image_url:
-          "https://via.placeholder.com/400x400/654321/FFFFFF?text=Colonial+Candle+Holder",
+          "https://via.placeholder.com/400x400/654321/FFFFFF?text=Minimalist+Candle+Holder",
         gid: "gid://shopify/Product/3234567890",
       },
       {
-        name: "Windsor Chair",
+        name: "Light Wood Chair",
         image_url:
-          "https://via.placeholder.com/400x400/8B4726/FFFFFF?text=Windsor+Chair",
+          "https://via.placeholder.com/400x400/8B4726/FFFFFF?text=Light+Wood+Chair",
         gid: "gid://shopify/Product/3234567891",
       },
       {
-        name: "Braided Area Rug",
+        name: "Neutral Area Rug",
         image_url:
-          "https://via.placeholder.com/400x400/A0522D/FFFFFF?text=Braided+Area+Rug",
+          "https://via.placeholder.com/400x400/A0522D/FFFFFF?text=Neutral+Area+Rug",
         gid: "gid://shopify/Product/3234567892",
       },
       {
-        name: "Pewter Decorative Tray",
+        name: "Ceramic Decorative Tray",
         image_url:
-          "https://via.placeholder.com/400x400/708090/FFFFFF?text=Pewter+Decorative+Tray",
+          "https://via.placeholder.com/400x400/708090/FFFFFF?text=Ceramic+Decorative+Tray",
         gid: "gid://shopify/Product/3234567893",
       },
     ],
@@ -81,8 +81,8 @@ export const styleMetadata = {
     name: "Traditional",
     description: "Classic elegance with rich colors and ornate details",
   },
-  colonial: {
-    name: "Colonial",
-    description: "Rustic charm with historical American style elements",
+  scandinavian: {
+    name: "Scandinavian",
+    description: "Light, airy spaces with natural materials and functional design",
   },
 };

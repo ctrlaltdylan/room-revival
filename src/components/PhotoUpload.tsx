@@ -41,9 +41,12 @@ export function PhotoUpload({ onPhotoSelect }: PhotoUploadProps) {
             className="w-full rounded-lg object-cover"
             style={{ maxHeight: '400px' }}
           />
-          <Button onClick={handleButtonClick} className="w-full">
-            Choose Different Photo
-          </Button>
+          <button
+            onClick={handleButtonClick}
+            className="w-full text-center text-sm text-gray-500 hover:text-gray-700 underline py-2"
+          >
+            Retake the photo
+          </button>
         </div>
       ) : (
         <div className="flex flex-col items-center justify-center p-8 border-2 border-dashed border-gray-300 rounded-lg">

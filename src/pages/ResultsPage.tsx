@@ -1,6 +1,7 @@
 import type { Product as ShopifyProduct } from '@shopify/shop-minis-platform';
 import { useEffect, useState, useRef } from 'react';
 import { useLocation, useNavigate } from 'react-router';
+import { Button } from '@shopify/shop-minis-react';
 import { StyleType } from '../types';
 import { ProductSearchStep } from '../components/ProductSearchStep';
 import { ImageGenerationStep } from '../components/ImageGenerationStep';
@@ -93,33 +94,49 @@ export function ResultsPage() {
     return null;
   }
 
+  const handleReimagineAnother = () => {
+    console.log('[ResultsPage] Reimagine another room - navigating to home');
+    navigate('/');
+  };
+
   return (
     <div className="min-h-screen flex flex-col p-6">
       <div className="flex-1 flex flex-col max-w-2xl mx-auto w-full">
-        <h1 className="text-3xl font-bold text-center mb-2">
-          your room reimagined
-        </h1>
-        <p className="text-lg text-center text-gray-600 mb-8">
-          AI-powered design analysis and product recommendations
-        </p>
-
         <div className="mb-8">
           {!foundProduct ? (
             // Step 1: Search for products
-            <ProductSearchStep
-              style={state.selectedStyle}
-              onProductFound={setFoundProduct}
-            />
+            <>
+              <h1 className="text-3xl font-bold text-center mb-2">
+                your room reimagined
+              </h1>
+              <p className="text-lg text-center text-gray-600 mb-8">
+                AI-powered design analysis and product recommendations
+              </p>
+              <ProductSearchStep
+                style={state.selectedStyle}
+                onProductFound={setFoundProduct}
+              />
+            </>
           ) : (
             // Step 2: Display generation result
             <ImageGenerationStep
               product={foundProduct}
+              style={state.selectedStyle}
               generatedImageUrl={generatedImageUrl}
               isLoading={isGenerating}
               error={generationError}
             />
           )}
         </div>
+
+        {/* Show "Reimagine another room" button after generation is complete */}
+        {!isGenerating && generatedImageUrl && (
+          <div className="mt-8">
+            <Button onClick={handleReimagineAnother} className="w-full h-12">
+              Reimagine another room
+            </Button>
+          </div>
+        )}
       </div>
     </div>
   );

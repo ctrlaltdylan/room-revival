@@ -1,4 +1,4 @@
-export type StyleType = 'modern' | 'traditional' | 'colonial';
+export type StyleType = 'modern' | 'traditional' | 'scandinavian';
 
 export interface Product {
   name: string;
@@ -18,7 +18,7 @@ export interface StyleData {
 export interface ProductData {
   modern: StyleData;
   traditional: StyleData;
-  colonial: StyleData;
+  scandinavian: StyleData;
 }
 
 export interface GenerationResult {

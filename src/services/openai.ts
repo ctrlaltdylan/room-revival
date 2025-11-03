@@ -25,7 +25,7 @@ export function configureOpenAI(key: string) {
 /**
  * Generate a room redesign using OpenAI's GPT-4o with vision
  * @param roomImageUrl - URL or base64 data URL of the room photo
- * @param style - The style to apply (modern, traditional, colonial)
+ * @param style - The style to apply (modern, traditional, scandinavian)
  * @param products - Products to include in the design
  * @returns Generated text description (GPT-4o doesn't generate images directly)
  */
@@ -123,7 +123,7 @@ export async function generateRoomDesignWithOpenAI(
 /**
  * Generate a room redesign image using GPT-4o analysis + DALL-E 3 generation
  * @param roomImageUrl - URL or base64 data URL of the room photo
- * @param style - The style to apply (modern, traditional, colonial)
+ * @param style - The style to apply (modern, traditional, scandinavian)
  * @param products - Products to include in the design
  * @returns Object with both the analysis text and generated image URL
  */

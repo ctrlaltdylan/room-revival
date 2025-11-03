@@ -18,17 +18,23 @@ A mobile-only Shopify Mini that allows customers to upload photos of their rooms
 npm install
 ```
 
-### 2. Configure fal.ai API
+### 2. Configure API Keys
 
-1. Get your API key from [fal.ai dashboard](https://fal.ai/dashboard)
-2. Copy `.env.example` to `.env`:
+1. Copy the vars template:
    ```bash
-   cp .env.example .env
+   cp src/vars.example.ts src/vars.ts
    ```
-3. Add your API key to `.env`:
+
+2. Edit `src/vars.ts` and add your API keys:
+   - **FAL_API_KEY**: Get from [fal.ai dashboard](https://fal.ai/dashboard)
+   - **OPENAI_API_KEY**: Get from [OpenAI platform](https://platform.openai.com/api-keys) (optional, for testing)
+
+   ```typescript
+   export const FAL_API_KEY = 'your_fal_api_key_here';
+   export const OPENAI_API_KEY = 'your_openai_api_key_here';
    ```
-   FAL_API_KEY=your_actual_api_key_here
-   ```
+
+3. **Important**: `src/vars.ts` is gitignored and should never be committed to source control
 
 ### 3. Update Product Data
 
