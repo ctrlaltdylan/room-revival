@@ -22,7 +22,7 @@
     "@ai-sdk/openai": "2.0.23",
     "@fal-ai/client": "1.6.0",
     "@shopify/shop-minis-react": "0.2.9",
-    "ai": "5.0.29",
+    "ai": "5.0.52",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "react-router": "7.7.0",
